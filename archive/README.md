@@ -1,9 +1,11 @@
 # 과거 기록과 복원 안내
 
-<!-- presentation-thesis-structure-20261121 -->
-<a id="presentation-thesis-structure-20261121"></a>
-[논문5장에 맞춘 발표](STATUS_HISTORY.md#presentation-thesis-structure-20261121) · [구성 선택](DESIGN_ALTERNATIVES.md#presentation-thesis-structure-20261121) · [검수·정리](DIAGNOSTIC_HISTORY.md#presentation-thesis-structure-20261121) · [후속 준비](PLAN_HISTORY.md#presentation-thesis-structure-20261121)
-<!-- /presentation-thesis-structure-20261121 -->
+<!-- final-presentation-script-20261130 -->
+<a id="final-presentation-script-20261130"></a>
+사용자가 준비한 최종발표 사본16장을 기준으로 영상 포함15~20분 발표 대본을 작성했다. 본 발표는18분 계획이며 시연은12번이다. Google Drive 링크의 MP4를 읽어 영상212.633초와 video/audio 트랙을 확인했다. 영상 약3분33초, 설명·화면전환 약14분27초로 배분하고 영상 중 낭독은 생략한다. 영상 재생 전후의 연결 멘트와15분 축약·20분 확장 기준을 함께 둔다.
+
+대본·영상 분석·검수 원문은 최종발표/와 대화기록/의 로컬 전용 자료다. [현재 범위와 보존 이력](STATUS_HISTORY.md#final-presentation-script-20261130).
+<!-- /final-presentation-script-20261130 -->
 
 <!-- kali-cli-soul-20261120 -->
 <a id="kali-cli-soul-20261120"></a>

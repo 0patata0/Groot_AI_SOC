@@ -1396,6 +1396,7 @@ Brave 제어에서는 창·접근성 요소·키 입력 실패가 반복됐다. 
 
 
 <!-- final-presentation-script-20261130 -->
+**발표자: 1명 / 발표자 간 분배: 없음**
 <a id="final-presentation-script-20261130"></a>
 ## 사용자 최종16장 기준 발표 대본
 

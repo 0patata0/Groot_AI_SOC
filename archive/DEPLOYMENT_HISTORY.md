@@ -2508,6 +2508,7 @@ Hermes·공동 관리 경로의 최종 완료 경계에서 추가 공백을 확�
 
 
 <!-- final-presentation-script-20261130 -->
+**발표자: 1명 / 발표자 간 분배: 없음**
 <a id="final-presentation-script-20261130"></a>
 ## 사용자 최종16장 기준 발표 대본
 

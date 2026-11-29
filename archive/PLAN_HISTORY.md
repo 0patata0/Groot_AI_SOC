@@ -7409,6 +7409,7 @@ Native R12는 세 역할의 initialize·prepare를 통과했으나 peers에서 p
 
 
 <!-- final-presentation-script-20261130 -->
+**발표자: 1명 / 발표자 간 분배: 없음**
 <a id="final-presentation-script-20261130"></a>
 ## 사용자 최종16장 기준 발표 대본
 

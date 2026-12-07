@@ -57,6 +57,9 @@ deployment/*.local.conf
 # 졸업논문 참고자료와 작성 중 원고는 로컬에 보관
 /논문/
 
+# 최종보고서 본문·그림 배치 안내는 로컬에만 보관
+/최종보고서/
+
 # Model weights and generated training/export artifacts stay on DGX/Thor.
 # Keep small source/config/provenance manifests in Git; never force-add weights.
 *.[gG][gG][uU][fF]

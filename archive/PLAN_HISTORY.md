@@ -1,5 +1,12 @@
 # 계획 이력
 
+<!-- thesis-final-file-sync-20261207 -->
+<a id="thesis-final-file-sync-20261207"></a>
+## 2026-12-07 제출 논문 최종본 기준 문서 동기화
+
+논문은 제출 후 동결한다. 제출본의 구조·쪽수·산출물 수치는 최종 MD/DOCX/PDF와 출력 검수 원장을 기준으로 갱신한다. 로컬 PDF124쪽/본문1~117, Google Docs PDF122쪽, 목차154항목은 각 출력물에서 모두 일치한다. 본문2,182문단·표69·코드10블록·이미지25·참고 문헌32를 대조했다. 논문 산출물 자체는 Git 제외다. 이후 운영 결과는 논문에 추가하지 않고 별도 기록한다.
+<!-- /thesis-final-file-sync-20261207 -->
+
 <!-- presentation-thesis-structure-20261121 -->
 <a id="presentation-thesis-structure-20261121"></a>
 ## 2026-11-21 발표 흐름과 후속 준비

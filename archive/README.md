@@ -1,5 +1,10 @@
 # 과거 기록과 복원 안내
 
+<!-- thesis-final-file-sync-20261207 -->
+<a id="thesis-final-file-sync-20261207"></a>
+[제출 논문 최종 파일 기준 현황 동기화](STATUS_HISTORY.md#thesis-final-file-sync-20261207) · [후속 계획](PLAN_HISTORY.md#thesis-final-file-sync-20261207)
+<!-- /thesis-final-file-sync-20261207 -->
+
 <!-- portfolio-closeout-20261205 -->
 <a id="portfolio-closeout-20261205"></a>
 사용자가 프로젝트 종료를 확인해 기존 구현·검증 기록을 개인 포트폴리오로 정리했다. 확인된 개인 역할은 팀장·프로젝트 총괄·AI 관제/MCP 개발이다. 누적 개발 이력 중심의 기존 초안을 프로젝트 소개·개인 기여·논리 구성도·문제 해결 사례3개·검증 결과·한계로 재구성했다. 팀의 네트워크·웹 보안 구축 성과와 개인의 설계·개발·통합 검증 범위를 구분했다.

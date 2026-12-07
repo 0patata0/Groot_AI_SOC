@@ -1,5 +1,14 @@
 # 현황 이력
 
+<!-- thesis-final-file-sync-20261207 -->
+<a id="thesis-final-file-sync-20261207"></a>
+## 2026-12-07 제출 논문 최종본을 기준으로 현황 동기화
+
+제출 완료 판본은 로컬 MD·DOCX·PDF와 `출력_검수.json`을 기준으로 확인했다. 본문은 서론·설계 및 구현·실험 및 연구·구현 결과·결론의5장이고 Abstract 본문은 한글이다. 로컬 PDF124쪽(본문1~117), Google Docs PDF122쪽이며 서론은 각각 본문1쪽이다. 본문/그림/표 목차154항목은 각 출력물에서 모두 일치했다. 본문2,182문단·표69·코드10블록·이미지25·참고 문헌32를 확인했다. 논문 산출물·검수 원장은 Git 제외이며 논문은 동결 상태다. 수치·쪽수·구성만 최종본 기준으로 현황 문서에 맞췄고 논문 파일은 수정하지 않았다. 제출 완료는 사용자 확인이며 새 시험·운영 변경·재제출은 수행하지 않았다.
+
+논문 SHA256: MD `2d3ca36c04886b05d94355e3da900332efb5932dbb2d5bf9f9dffc564a5d8d49`, DOCX `911a839d6016b549b5e8bcfb879986f3f55c4acd877396d4ff7ece462e9a95c0`, PDF `a4bf2eaad6475e90a509a5f80e0130babdcf28efab4a922d099ed7d4f419986b`.
+<!-- /thesis-final-file-sync-20261207 -->
+
 <!-- presentation-thesis-structure-20261121 -->
 <a id="presentation-thesis-structure-20261121"></a>
 ## 2026-11-21 논문5장에 맞춘 최종발표 재구성
